@@ -227,18 +227,18 @@ export default function App() {
           </motion.div>
 
           {/* Stats */}
-          <div className="mt-20 grid grid-cols-3 gap-8 max-w-3xl mx-auto">
+          <div className="mt-12 md:mt-20 grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 max-w-3xl mx-auto">
             <div className="text-center">
-              <p className="text-4xl font-serif text-spa-gold mb-1">10+</p>
-              <p className="text-xs uppercase tracking-widest text-white/60">Años de Experiencia</p>
+              <p className="text-3xl md:text-4xl font-serif text-spa-gold mb-1">10+</p>
+              <p className="text-[10px] md:text-xs uppercase tracking-widest text-white/60">Años de Experiencia</p>
             </div>
             <div className="text-center">
-              <p className="text-4xl font-serif text-spa-gold mb-1">5K+</p>
-              <p className="text-xs uppercase tracking-widest text-white/60">Clientes Felices</p>
+              <p className="text-3xl md:text-4xl font-serif text-spa-gold mb-1">5K+</p>
+              <p className="text-[10px] md:text-xs uppercase tracking-widest text-white/60">Clientes Felices</p>
             </div>
             <div className="text-center">
-              <p className="text-4xl font-serif text-spa-gold mb-1">20+</p>
-              <p className="text-xs uppercase tracking-widest text-white/60">Tratamientos</p>
+              <p className="text-3xl md:text-4xl font-serif text-spa-gold mb-1">20+</p>
+              <p className="text-[10px] md:text-xs uppercase tracking-widest text-white/60">Tratamientos</p>
             </div>
           </div>
         </div>
@@ -384,17 +384,17 @@ export default function App() {
           <p className="text-spa-gold font-semibold tracking-[0.2em] uppercase mb-4">Galería</p>
           <h2 className="text-5xl md:text-6xl font-serif mb-16">Nuestro Espacio</h2>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 h-[600px]">
-            <div className="col-span-2 row-span-2 rounded-3xl overflow-hidden">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 h-auto md:h-[600px]">
+            <div className="sm:col-span-2 sm:row-span-2 h-64 sm:h-auto rounded-3xl overflow-hidden">
               <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1000" alt="Spa 1" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" referrerPolicy="no-referrer" />
             </div>
-            <div className="rounded-3xl overflow-hidden">
+            <div className="h-48 sm:h-auto rounded-3xl overflow-hidden">
               <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=600" alt="Spa 2" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" referrerPolicy="no-referrer" />
             </div>
-            <div className="rounded-3xl overflow-hidden">
+            <div className="h-48 sm:h-auto rounded-3xl overflow-hidden">
               <img src="https://images.unsplash.com/photo-1591343395582-99bf4eb46a44?auto=format&fit=crop&q=80&w=600" alt="Spa 3" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" referrerPolicy="no-referrer" />
             </div>
-            <div className="col-span-2 rounded-3xl overflow-hidden">
+            <div className="sm:col-span-2 h-48 sm:h-auto rounded-3xl overflow-hidden">
               <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=1000" alt="Spa 4" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" referrerPolicy="no-referrer" />
             </div>
           </div>
